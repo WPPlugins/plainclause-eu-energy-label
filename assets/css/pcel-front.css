@@ -1,0 +1,15 @@
+.pcel-label{--pcel-h:38px;display:flex;flex-wrap:wrap;align-items:center;gap:.4em 1em;margin:.6em 0}
+.pcel-arrow{display:inline-flex;align-items:stretch;height:var(--pcel-h);color:#000;text-decoration:none;box-shadow:none;border:0;font-family:Calibri,Carlito,"Segoe UI",Arial,sans-serif;line-height:1;cursor:pointer;background:none;padding:0;filter:drop-shadow(1px 0 0 #000) drop-shadow(-1px 0 0 #000) drop-shadow(0 1px 0 #000) drop-shadow(0 -1px 0 #000)}
+span.pcel-arrow{cursor:default}
+.pcel-arrow:focus-visible{outline:3px solid #1d4ed8;outline-offset:4px}
+.pcel-arrow__cls{display:flex;align-items:center;justify-content:center;box-sizing:border-box;min-width:calc(var(--pcel-h) * 1.8);padding:0 calc(var(--pcel-h) * .25) 0 calc(var(--pcel-h) * .6);background:var(--pcel-c);color:#fff;font-weight:700;font-size:calc(var(--pcel-h) * .6);white-space:nowrap;clip-path:polygon(0 50%,calc(var(--pcel-h) * .5) 0,100% 0,100% 100%,calc(var(--pcel-h) * .5) 100%)}
+.pcel-arrow--right{flex-direction:row-reverse}
+.pcel-arrow--right .pcel-arrow__cls{padding:0 calc(var(--pcel-h) * .6) 0 calc(var(--pcel-h) * .25);clip-path:polygon(0 0,calc(100% - var(--pcel-h) * .5) 0,100% 50%,calc(100% - var(--pcel-h) * .5) 100%,0 100%)}
+.pcel-arrow__range{display:flex;flex-direction:column;align-items:center;justify-content:space-around;box-sizing:border-box;min-width:calc(var(--pcel-h) * .75);padding:0 3px;background:#fff;color:#000;font-weight:700;font-size:calc(var(--pcel-h) * .27)}
+.pcel-c0{--pcel-c:#009a44}.pcel-c1{--pcel-c:#52ae32}.pcel-c2{--pcel-c:#c8d400}.pcel-c3{--pcel-c:#ffdd00}.pcel-c4{--pcel-c:#fbba00}.pcel-c5{--pcel-c:#eb690b}.pcel-c6{--pcel-c:#e2001a}
+.pcel-sheet,.pcel-eprel{font-size:.9em}
+.pcel-dialog{border:0;border-radius:6px;padding:14px;max-width:min(92vw,560px);box-shadow:0 10px 40px rgba(0,0,0,.4)}
+.pcel-dialog::backdrop{background:rgba(0,0,0,.6)}
+.pcel-dialog img{display:block;max-width:100%;max-height:78vh;height:auto;margin:0 auto}
+.pcel-dialog__close{display:block;margin:0 0 8px auto;padding:6px 14px;cursor:pointer;font:inherit}
+.pcel-label--loop{justify-content:center}

@@ -1,0 +1,3 @@
+.pcel-pro-hint{font-style:italic}
+.pcel-file{display:inline-block;min-width:8em;margin:0 .5em;color:#50575e}
+#woocommerce-product-data ul.wc-tabs li.pcel_options a::before{content:"\f155"}
